@@ -7,17 +7,21 @@
     <title>Pacman - Mini Game Tech</title>
 </head>
 <body>
-    <div class="grid-bg"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <div class="wrap">
         <a class="back-link" href="../game_library.html">&larr; Torna alla home</a>
         
-        <div class="title-row">
-            <span class="icon">👻</span>
-            <h1>PACMAN</h1>
+        <div class="game-header">
+            <div class="title-row">
+                <span class="icon" aria-hidden="true">👻</span>
+                <h1>PACMAN</h1>
+            </div>
+            <div class="meta-row">
+                <span class="badge">Disponibile dal 28/09/2026</span>
+                <a class="badge_download" href="#downloads">Download disponibile</a>
+            </div>
         </div>
-        <span class="badge">Disponibile dal 28/09/2026</span>
-        <span class="badge_download">Download disponibile</span>
 
         <div class="screenshots">
             <img class="shot" src="../../Screen/Pacman/Schermata_Principale.png" alt="Schermata principale">
@@ -25,7 +29,7 @@
             <img class="shot" src="../../Screen/Pacman/Gioco_Principale.png" alt="Schermata principale del gioco">
         </div>
 
-        <section>
+        <section class="game-panel">
             <h2>Descrizione</h2>
             <p>
                 Questa è la mia versione personale del classico Pac-Man, dove devi
@@ -37,7 +41,7 @@
             </p>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Storia del gioco</h2>
             <p>
                 Alla fine degli anni '70, le sale giochi erano dominate da sparatutto spaziali bui e aggressivi.
@@ -54,9 +58,9 @@
             </p>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Caratteristiche</h2>
-            <ul>
+            <ul class="feature-list">
                 <li>Grafica retro in stile arcade con animazioni classiche</li>
                 <li>Movimento fluido di Pac-Man in tutte e 4 le direzioni</li>
                 <li>Effetto tunnel per passare da un lato all'altro dello schermo</li>
@@ -65,7 +69,7 @@
             </ul>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Comandi</h2>
             <table class="controls-table">
                 <tr><td>Freccie direzionali</td><td>Muovi Pac-Man</td></tr>
@@ -76,12 +80,12 @@
             </table>
         </section>
 
-        <section>
+        <section class="game-panel" id="downloads">
             <h2>Downloads</h2>
 
             <div class="downloads">
                 <a class="dl-btn" href="../../Download_games/Pacman/pacman_game_linux.zip">
-                    <span class="dl-icon">🐧</span>
+                    <span class="dl-icon" aria-hidden="true">🐧</span>
                     Linux
                     <span class="dl-sub">.zip</span>
                 </a>

@@ -7,17 +7,21 @@
     <title>Tetris - Mini Game Tech</title>
 </head>
 <body>
-    <div class="grid-bg"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <div class="wrap">
         <a class="back-link" href="../game_library.html">&larr; Torna alla home</a>
-        
-        <div class="title-row">
-            <span class="icon">🧱</span>
-            <h1>TETRIS</h1>
+
+        <div class="game-header">
+            <div class="title-row">
+                <span class="icon" aria-hidden="true">🧱</span>
+                <h1>FROGGER</h1>
+            </div>
+            <div class="meta-row">
+                <span class="badge">Disponibile dal 24/10/2026</span>
+                <a class="badge_download" href="#downloads">Download disponibile</a>
+            </div>
         </div>
-        <span class="badge">Disponibile dal 24/10/2026</span>
-        <span class="badge_download">Download disponibile</span>
 
         <div class="screenshots">
             <img class="shot" src="../../Screen/Tetris/Main_Menu.png" alt="Schermata principale">
@@ -25,7 +29,7 @@
             <img class="shot" src="../../Screen/Tetris/Main_Game.png" alt="Gioco principale">
         </div>
 
-        <section>
+        <section class="game-panel">
             <h2>Descrizione</h2>
             <p>
                 Questa è la mia versione del classico Tetris, dove devi incastrare
@@ -37,7 +41,7 @@
             </p>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Storia del gioco</h2>
             <p>
                 Creato nel 1984 dall'ingegnere informatico sovietico Alexey Pajitnov, Tetris è uno dei 
@@ -66,16 +70,16 @@
             </p>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Caratteristiche</h2>
-            <ul>
+            <ul class="feature-list">
                 <li>Grafica moderna</li>
                 <li>Possibilità di mettere in pausa le partite</li>
                 <li>Controlli da tastiera semplici</li>
             </ul>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Comandi</h2>
             <table class="controls-table">
                 <tr><td>Frecciette direzionali</td><td>Rotazione e caduta maggiore del blocco</td></tr>
@@ -84,18 +88,18 @@
             </table>
         </section>
 
-        <section>
+        <section class="game-panel" id="downloads">
             <h2>Downloads</h2>
 
             <div class="downloads">
                 <a class="dl-btn" href="../../Download_games/Tetris/Tetris_Linux.zip">
-                    <span class="dl-icon">🐧</span>
+                    <span class="dl-icon" aria-hidden="true">🐧</span>
                     Linux
                     <span class="dl-sub">.zip</span>
                 </a>
 
                 <a class="dl-btn" href="../../Download_games/Tetris/Tetris_Windows.zip">
-                    <span class="dl-icon">🪟</span>
+                    <span class="dl-icon" aria-hidden="true">🪟</span>
                     Windows
                     <span class="dl-sub">.zip</span>
                 </a>

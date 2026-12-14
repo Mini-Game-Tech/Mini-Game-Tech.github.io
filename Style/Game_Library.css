@@ -445,26 +445,6 @@ a.card:hover .sprite {
     box-shadow: 0 0 8px var(--accent-primary);
 }
 
-.badge.soon {
-    position: static;
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    white-space: nowrap;
-    width: fit-content;
-    background: rgba(255, 209, 102, .15);
-    color: var(--accent-secondary);
-}
-
-.badge.soon::before {
-    content: "";
-    flex-shrink: 0;
-    width: 8px;
-    height: 8px;
-    background: var(--accent-secondary);
-    box-shadow: none;
-}
-
 .card-body {
     padding: 22px 20px 20px;
     flex-grow: 1;
@@ -521,53 +501,46 @@ a.card:hover .sprite {
     color: #06070d;
 }
 
-/* --- TILE "NESSUN PROGETTO" / CARD IN SVILUPPO --- */
-.card-empty {
-    border: 2px dashed #343863;
-    box-shadow: none;
-    background: transparent;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 32px 22px;
-    gap: 14px;
-    opacity: .9;
-}
-
-.card-empty.card {
+/* --- NOTA STATO SVILUPPO --- */
+.roadmap-note {
+    margin-top: 56px;
+    padding: 24px 28px;
     display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: flex-start;
-    text-align: left;
-    width: 100%;
-    padding: 0;
+    align-items: flex-start;
+    gap: 28px;
     background: var(--panel);
-    border: 2px solid color-mix(in srgb, var(--c) 45%, #20223a);
-    box-shadow: 6px 6px 0 color-mix(in srgb, var(--c) 25%, #05050a);
+    border: 1px solid var(--panel-edge);
+    border-left: 3px solid var(--accent-secondary);
+    border-radius: 6px;
 }
 
-.card-empty.card .screen {
-    width: 100%;
-    border-bottom-style: dashed;
+.roadmap-meta {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-secondary);
+    padding-top: 2px;
+    min-width: 120px;
 }
 
-.card-empty.card .card-body {
-    width: 100%;
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
+.roadmap-body h2 {
+    font-family: var(--font-body);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 4px;
 }
 
-.card-empty.card .card-footer {
-    justify-content: flex-end;
+.roadmap-body p {
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    max-width: 720px;
 }
-
-.card-empty .card-title { font-size: 11px; margin: 0; }
-.card-empty.card .card-title { font-size: 13px; margin-bottom: 12px; }
-.card-empty .card-desc { flex-grow: 0; margin: 0; }
-.card-empty.card .card-desc { flex-grow: 1; margin-bottom: 20px; }
-.card-empty .tool { font-size: 40px; color: var(--accent-secondary); }
 
 /* --- FOOTER --- */
 footer {
@@ -612,6 +585,7 @@ footer a:hover { text-decoration: underline; }
     .nav-links .label { display: none; }
     .nav-links a.btn-secondary .label { display: inline; }
     .section-title { font-size: 22px; }
+    .roadmap-note { flex-direction: column; gap: 10px; padding: 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -7,24 +7,28 @@
     <title>Space Invaders - Mini Game Tech</title>
 </head>
 <body>
-    <div class="grid-bg"></div>
+    <div class="scanlines" aria-hidden="true"></div>
 
     <div class="wrap">
         <a class="back-link" href="../game_library.html">&larr; Torna alla home</a>
-        
-        <div class="title-row">
-            <span class="icon">👾</span>
-            <h1>SPACE INVADERS</h1>
+
+        <div class="game-header">
+            <div class="title-row">
+                <span class="icon" aria-hidden="true">👾</span>
+                <h1>SPACE INVADERS</h1>
+            </div>
+            <div class="meta-row">
+                <span class="badge">Disponibile dal 07/10/2026</span>
+                <a class="badge_download" href="#downloads">Download disponibile</a>
+            </div>
         </div>
-        <span class="badge">Disponibile dal 07/10/2026</span>
-        <span class="badge_download">Download disponibile</span>
 
         <div class="screenshots">
             <img class="shot" src="../../Screen/Space%20Invaders/Menu_Principale.png" alt="Schermata principale">
             <img class="shot" src="../../Screen/Space%20Invaders/Gioco_Principale.png" alt="Schermata principale del gioco">
         </div>
 
-        <section>
+        <section class="game-panel">
             <h2>Descrizione</h2>
             <p>
                 Questa è la mia versione personale del classico Space Invaders, dove devi
@@ -36,7 +40,7 @@
             </p>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Storia del gioco</h2>
             <p>
                 Creato nel 1978 dal game designer giapponese Tomohiro Nishikado e pubblicato dalla Taito, 
@@ -59,16 +63,16 @@
             </p>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Caratteristiche</h2>
-            <ul>
+            <ul class="feature-list">
                 <li>Grafica retro in stile arcade con animazioni classiche</li>
                 <li>Sistema di vite con rientro immediato in gioco</li>
                 <li>Controlli semplici e reattivi con le frecce della tastiera</li>
             </ul>
         </section>
 
-        <section>
+        <section class="game-panel">
             <h2>Comandi</h2>
             <table class="controls-table">
                 <tr><td>Freccie destra e sinistra, A e D</td><td>Muovi la navicella</td></tr>
@@ -76,18 +80,18 @@
             </table>
         </section>
 
-        <section>
+        <section class="game-panel" id="downloads">
             <h2>Downloads</h2>
 
             <div class="downloads">
-                <a class="dl-btn" href="../../Download_games/Space%20Invaders/Space_Invaders_Linux.zip">
-                    <span class="dl-icon">🐧</span>
+                <a class="dl-btn" href="../../Download_games/Space_Invaders/Space_Invaders_Linux.zip" download>
+                    <span class="dl-icon" aria-hidden="true">🐧</span>
                     Linux
                     <span class="dl-sub">.zip</span>
                 </a>
 
-                <a class="dl-btn" href="../../Download_games/Space%20Invaders/Space_Invaders_Windows.zip">
-                    <span class="dl-icon">🪟</span>
+                <a class="dl-btn" href="../../Download_games/Space_Invaders/Space_Invaders_Windows.zip" download>
+                    <span class="dl-icon" aria-hidden="true">🪟</span>
                     Windows
                     <span class="dl-sub">.zip</span>
                 </a>

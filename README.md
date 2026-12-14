@@ -47,9 +47,10 @@ Each game comes with a menu, an in-game tutorial and keyboard controls, so you c
 | **Pacman** | ✅ Available | ✅ | ❌ |
 | **Space Invaders** | ✅ Available | ✅ | ✅ |
 | **Tetris** | ✅ Available | ✅ | ✅ |
-| **Snake** | 🔧 In progress | 🔜 | 🔜 |
-| **2048** | 🔧 In progress| 🔜 | 🔜 |
-| **Donkey Kong** | 🔧 In progress | 🔜 | 🔜 |
+| **Snake** | ✅ Available | ✅ | ✅ |
+| **2048** | ✅ Available| ✅ | ✅ |
+| **Donkey Kong** | ✅ Available | ✅ | ✅ |
+| **Out Run** | ✅ Available | ✅ |✅|
 
 ### Controls
 
@@ -59,6 +60,8 @@ Each game comes with a menu, an in-game tutorial and keyboard controls, so you c
 | **Pacman** | Arrow keys or `W` `A` `S` `D` | `Enter` / `Esc` | Eat every dot and avoid the ghosts |
 | **SPACE INVADERS** | Arrow key or `A` `D` | `Enter` / `Esc` | Destroy every enemy |
 | **Tetris** | Arrow key or `W` `A` `S` `D` or Space | `P` for pause | Fits the various pieces together |
+| **Snake** | Arrow keys | `P` or `ESC` for pause | Eat as much fruit as possible without hitting the wall or eat your own tail |
+|**2048** | Arrow Keys | `Dedicated buttons` to exit the game or to return to the home | Combine the most tiles by making the most points |
 
 Both games start with **3 lives**.
 
@@ -106,9 +109,10 @@ Minigame Tech is also available as an Android app: a lightweight native wrapper 
 - [x] Pacman
 - [x] Space Invaders
 - [x] Tetris
-- [ ] Snake *(in progress)*
-- [ ] 2048 *(in progress)*
-- [ ] Donkey Kong *(in progress)*
+- [x] Snake
+- [x] 2048
+- [x] Donkey Kong
+- [x] Out Run
 - [ ] Original minigames (beyond the classic clones)
 
 ## 🐞 Feedback & Bug Reports
