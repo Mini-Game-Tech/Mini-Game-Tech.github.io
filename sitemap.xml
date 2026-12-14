@@ -37,4 +37,28 @@
         <priority>0.8</priority>
     </url>
 
+    <url>
+        <loc>https://mini-game-tech.github.io/Pages/Game_Pages/snake.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://mini-game-tech.github.io/Pages/Game_Pages/2048.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://mini-game-tech.github.io/Pages/Game_Pages/donkey_kong.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://mini-game-tech.github.io/Pages/Game_Pages/outrun.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
 </urlset>
